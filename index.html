@@ -194,7 +194,7 @@
     border-top:1px solid var(--line);
   }
   .hero-news h2{
-    font-family:'IBM Plex Mono', monospace; font-size:12px;
+    font-family:'IBM Plex Mono', monospace; font-size:14px;
     font-weight:600; letter-spacing:.16em; text-transform:uppercase;
     color:var(--accent); margin-bottom:12px;
   }
@@ -202,8 +202,11 @@
     display:flex; justify-content:space-between; align-items:baseline;
     gap:8px 18px; flex-wrap:wrap;
   }
+  .hero-news-item + .hero-news-item{
+    margin-top:12px; padding-top:12px; border-top:1px dashed var(--line-soft);
+  }
   .hero-news-item p{
-    flex:1 1 250px; color:var(--text); font-size:15px; line-height:1.65;
+    flex:1 1 250px; color:var(--text); font-size:16px; line-height:1.65;
   }
   .hero-news-item a{
     color:var(--accent); font-weight:600;
@@ -212,8 +215,8 @@
   .hero-news-item a:hover{ color:#F0F5F9; }
   .hero-news-item strong{ color:var(--text); font-weight:600; }
   .hero-news-item time{
-    flex:0 0 auto; color:var(--text-faint);
-    font-family:'IBM Plex Mono', monospace; font-size:11px;
+    flex:0 0 auto; color:var(--text-dim);
+    font-family:'IBM Plex Mono', monospace; font-size:12px;
     white-space:nowrap;
   }
 
@@ -528,6 +531,7 @@
     margin-bottom:8px;
   }
   .pub-title, .pub-title a{ color:#EDF3F8; }
+  .pub-title[id]{ scroll-margin-top:90px; }
   .pub-title a:hover{ color:var(--accent); }
   .pub-authors{ font-size:14.5px; color:var(--text-dim); margin-bottom:12px; line-height:1.6; }
   .pub-authors .me{
@@ -938,6 +942,11 @@
             <p class="zh-only">三篇论文被 <strong>ICLR 2027</strong> 接收，其中一篇为共同第一作者：<a href="https://arxiv.org/pdf/2610.05089" target="_blank" rel="noopener">Cooldown Landmines</a>。🎉</p>
             <time datetime="2026-12"><span class="en-only">Dec 2026</span><span class="zh-only">2026 年 12 月</span></time>
           </div>
+          <div class="hero-news-item">
+            <p class="en-only"><a href="#pub-pathmark">PathMark</a> accepted to <strong>ACM CCS 2026</strong>. 🎉</p>
+            <p class="zh-only"><a href="#pub-pathmark">PathMark</a> 被 <strong>ACM CCS 2026</strong> 接收。🎉</p>
+            <time datetime="2026"><span class="en-only">2026</span><span class="zh-only">2026 年</span></time>
+          </div>
         </aside>
       </div>
 
@@ -1339,7 +1348,7 @@
       <article class="pub reveal">
         <div class="pub-idx">07</div>
         <div>
-          <p class="pub-title">Pathmark: Protecting intellectual property of mixture-of-expert llms via path watermarks</p>
+          <p class="pub-title" id="pub-pathmark">Pathmark: Protecting intellectual property of mixture-of-expert llms via path watermarks</p>
           <p class="pub-authors">Yudong Gao, Qingyue Wang, Yuanyuan Yuan, Ruixuan Huang, <span class="me">Linghan Chen</span>, Zimo Ji, Shuai Wang</p>
           <div class="pub-meta">
             <span class="pub-venue pub-done">CCS 2026 · accepted</span>
