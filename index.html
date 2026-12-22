@@ -189,6 +189,33 @@
     color:var(--accent); border-color:var(--accent);
     box-shadow:0 0 16px var(--glow);
   }
+  .hero-news{
+    max-width:530px; margin-top:34px; padding-top:18px;
+    border-top:1px solid var(--line);
+  }
+  .hero-news h2{
+    font-family:'IBM Plex Mono', monospace; font-size:12px;
+    font-weight:600; letter-spacing:.16em; text-transform:uppercase;
+    color:var(--accent); margin-bottom:12px;
+  }
+  .hero-news-item{
+    display:flex; justify-content:space-between; align-items:baseline;
+    gap:8px 18px; flex-wrap:wrap;
+  }
+  .hero-news-item p{
+    flex:1 1 250px; color:var(--text); font-size:15px; line-height:1.65;
+  }
+  .hero-news-item a{
+    color:var(--accent); font-weight:600;
+    text-decoration:underline; text-underline-offset:3px;
+  }
+  .hero-news-item a:hover{ color:#F0F5F9; }
+  .hero-news-item strong{ color:var(--text); font-weight:600; }
+  .hero-news-item time{
+    flex:0 0 auto; color:var(--text-faint);
+    font-family:'IBM Plex Mono', monospace; font-size:11px;
+    white-space:nowrap;
+  }
 
   /* ==========================================================
      实验舱:机械臂
@@ -904,6 +931,14 @@
           <a href="mailto:a1986181@adelaide.edu.au">email</a>
           <a href="https://scholar.google.com/citations?hl=en&amp;user=3MI23YkAAAAJ" target="_blank" rel="noopener">scholar</a>
         </nav>
+        <aside class="hero-news" aria-labelledby="hero-news-title">
+          <h2 id="hero-news-title"><span class="en-only">News</span><span class="zh-only">最新动态</span></h2>
+          <div class="hero-news-item">
+            <p class="en-only"><a href="https://arxiv.org/pdf/2610.05089" target="_blank" rel="noopener">Cooldown Landmines</a> accepted to <strong>ICLR 2027</strong>. 🎉</p>
+            <p class="zh-only"><a href="https://arxiv.org/pdf/2610.05089" target="_blank" rel="noopener">Cooldown Landmines</a> 被 <strong>ICLR 2027</strong> 接收。🎉</p>
+            <time datetime="2026-12"><span class="en-only">Dec 2026</span><span class="zh-only">2026 年 12 月</span></time>
+          </div>
+        </aside>
       </div>
 
       <!-- ===== 实验舱:关节联动机械臂 + 攻击日志 ===== -->
@@ -1236,10 +1271,10 @@
       <article class="pub reveal">
         <div class="pub-idx">01</div>
         <div>
-          <p class="pub-title">Cooldown Landmines: Cross-Tenant Interference Attacks on LLM Gateways</p>
+          <p class="pub-title"><a href="https://arxiv.org/pdf/2610.05089" target="_blank" rel="noopener">Cooldown Landmines: Cross-Tenant Interference Attacks on LLM Gateways</a></p>
           <p class="pub-authors">Y Gao∗, <span class="me">Linghan Chen∗</span>, W Wu, Q Shi, X Mao, M Zhou, J Li, X Liu, J Wang, M Guo, …</p>
           <div class="pub-meta">
-            <span class="pub-venue">ICLR 2027</span>
+            <span class="pub-venue pub-done">ICLR 2027 · accepted</span>
             <span class="pub-tag authorship"><span class="en-only">co-first author</span><span class="zh-only">共同一作</span></span>
           </div>
         </div>
